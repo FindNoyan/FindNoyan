@@ -68,11 +68,15 @@
 
 </div>
 
-## Trophies
+## Contribution Activity
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=FindNoyan&theme=radical&no-frame=true&column=7" alt="GitHub trophies" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=FindNoyan&bg_color=12002B&color=FF71CE&line=B967FF&point=01CDFF&area=true&area_color=B967FF&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com/?user=FindNoyan&theme=synthwave&hide_border=true" alt="GitHub streak stats" />
 
 </div>
 

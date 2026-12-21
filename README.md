@@ -43,7 +43,7 @@
 
 **AI & Automation**
 
-<img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini AI" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
 <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier" />
 
@@ -53,6 +53,7 @@
 
 | Project | Description | Stack | Live |
 | --- | --- | --- | --- |
+| [Portfolio Website](https://github.com/FindNoyan/noyan-portfolio) | My personal portfolio site with a project-fit quiz, case studies, product demos, and an AI chatbot | React · Vite · Tailwind | [findnoyan.me](https://findnoyan.me) |
 | [AutoFlow](https://github.com/FindNoyan/autoflow-dashboard) | Dashboard for monitoring automated workflows — runs, failures, and success rates at a glance | Next.js · Supabase | [Demo](https://autoflow.findnoyan.me) |
 | [LeadFlow](https://github.com/FindNoyan/leadflow-crm) | AI lead CRM with Hot/Warm/Cold scoring and an AI assistant over your own leads | Next.js · Supabase · Gemini | [Demo](https://leadflow.findnoyan.me) |
 | [TaskLane](https://github.com/FindNoyan/tasklane-app) | A Kanban-style task manager for small teams, with boards, due dates, and priority tracking | Laravel · Blade | Code on GitHub |

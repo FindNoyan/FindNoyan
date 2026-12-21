@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002B,50:2B0057,100:B967FF&height=200&section=header&text=Hi,%20I'm%20Noyan&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Automation%20Specialist&descAlignY=58&descSize=16" alt="Header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002B,50:2B0057,100:B967FF&height=200&section=header&text=Hi%2C%20I%27m%20Noyan&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" alt="Header banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=B967FF&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;AI+%26+Automation+Specialist;I+build+web+apps+that+get+clients;Next.js+%C2%B7+Laravel+%C2%B7+Python" alt="Typing animation" />
 
@@ -71,7 +71,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=FindNoyan&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" alt="GitHub trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=FindNoyan&theme=radical&no-frame=true&column=7" alt="GitHub trophies" />
 
 </div>
 

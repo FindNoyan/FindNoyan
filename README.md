@@ -72,6 +72,14 @@
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FindNoyan/FindNoyan/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FindNoyan/FindNoyan/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/FindNoyan/FindNoyan/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<br />
+
 <img src="https://streak-stats.demolab.com/?user=FindNoyan&theme=synthwave&hide_border=true" alt="GitHub streak stats" />
 
 </div>

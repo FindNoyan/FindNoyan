@@ -53,7 +53,7 @@
 
 | Project | Description | Stack | Live |
 | --- | --- | --- | --- |
-| [Portfolio Website](https://github.com/FindNoyan/noyan-portfolio) | My personal portfolio site with a project-fit quiz, case studies, product demos, and an AI chatbot | React · Vite · Tailwind | [findnoyan.me](https://findnoyan.me) |
+| [Portfolio](https://github.com/FindNoyan/noyan-portfolio) | My personal portfolio site with a project-fit quiz, case studies, product demos, and an AI chatbot | React · Vite · Tailwind | [findnoyan.me](https://findnoyan.me) |
 | [AutoFlow](https://github.com/FindNoyan/autoflow-dashboard) | Dashboard for monitoring automated workflows — runs, failures, and success rates at a glance | Next.js · Supabase | [Demo](https://autoflow.findnoyan.me) |
 | [LeadFlow](https://github.com/FindNoyan/leadflow-crm) | AI lead CRM with Hot/Warm/Cold scoring and an AI assistant over your own leads | Next.js · Supabase · Gemini | [Demo](https://leadflow.findnoyan.me) |
 | [TaskLane](https://github.com/FindNoyan/tasklane-app) | A Kanban-style task manager for small teams, with boards, due dates, and priority tracking | Laravel · Blade | Code on GitHub |

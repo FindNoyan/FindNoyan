@@ -7,7 +7,9 @@
 <br />
 
 <a href="https://www.linkedin.com/in/noyantanveer/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.upwork.com/freelancers/~0142802c1da34c8e5f"><img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
 <a href="https://findnoyan.me"><img src="https://img.shields.io/badge/Portfolio-2B0057?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.instagram.com/noyan_okay/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="mailto:noyantanveer35@gmail.com"><img src="https://img.shields.io/badge/Email-B967FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>

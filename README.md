@@ -72,7 +72,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=FindNoyan&bg_color=12002B&color=FF71CE&line=B967FF&point=01CDFF&area=true&area_color=B967FF&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=FindNoyan&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
 
 <br />
 

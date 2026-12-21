@@ -53,7 +53,7 @@
 
 | Project | Description | Stack | Live |
 | --- | --- | --- | --- |
-| [Portfolio](https://github.com/FindNoyan/noyan-portfolio) | My personal portfolio site with a project-fit quiz, case studies, product demos, and an AI chatbot | React · Vite · Tailwind | [findnoyan.me](https://findnoyan.me) |
+| [Portfolio Website](https://github.com/FindNoyan/noyan-portfolio) | My personal portfolio site with a project-fit quiz, case studies, product demos, and an AI chatbot | React · Vite · Tailwind | [findnoyan.me](https://findnoyan.me) |
 | [AutoFlow](https://github.com/FindNoyan/autoflow-dashboard) | Dashboard for monitoring automated workflows — runs, failures, and success rates at a glance | Next.js · Supabase | [Demo](https://autoflow.findnoyan.me) |
 | [LeadFlow](https://github.com/FindNoyan/leadflow-crm) | AI lead CRM with Hot/Warm/Cold scoring and an AI assistant over your own leads | Next.js · Supabase · Gemini | [Demo](https://leadflow.findnoyan.me) |
 | [TaskLane](https://github.com/FindNoyan/tasklane-app) | A Kanban-style task manager for small teams, with boards, due dates, and priority tracking | Laravel · Blade | Code on GitHub |
@@ -71,10 +71,6 @@
 ## Contribution Activity
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=FindNoyan&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
-
-<br />
 
 <img src="https://streak-stats.demolab.com/?user=FindNoyan&theme=synthwave&hide_border=true" alt="GitHub streak stats" />
 

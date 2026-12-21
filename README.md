@@ -1,88 +1,76 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:0d1117&height=220&section=header&text=Hi%20👋%2C%20I'm%20Noyan&fontSize=48&fontColor=00F0FF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20and%20Automation%20Specialist&descAlignY=58&descSize=18&descColor=BF91F3" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002B,50:2B0057,100:B967FF&height=200&section=header&text=Hi,%20I'm%20Noyan&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Automation%20Specialist&descAlignY=58&descSize=16" alt="Header banner" />
 
-<a href="https://www.upwork.com/freelancers/~0142802c1da34c8e5f">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+Apps;Automating+Businesses+with+AI;Full-Stack+%2B+Automation+%3D+%F0%9F%9A%80" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=B967FF&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;AI+%26+Automation+Specialist;I+build+web+apps+that+get+clients;Next.js+%C2%B7+Laravel+%C2%B7+Python" alt="Typing animation" />
 
-<br/>
+<br />
 
-<a href="https://www.linkedin.com/in/noyan-tanveer-0595152b6/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F0FF"/></a>
-<a href="https://www.upwork.com/freelancers/~0142802c1da34c8e5f"><img src="https://img.shields.io/badge/Upwork-0D1117?style=for-the-badge&logo=upwork&logoColor=BF91F3"/></a>
-<a href="https://noyandev.me/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00F0FF"/></a>
-<a href="mailto:noyantanveer35@gmail.com"><img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=BF91F3"/></a>
-<a href="https://www.instagram.com/btw_noyan/"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=00F0FF"/></a>
-<a href="https://www.facebook.com/btw.noyan"><img src="https://img.shields.io/badge/Facebook-0D1117?style=for-the-badge&logo=facebook&logoColor=BF91F3"/></a>
-
-<img src="https://komarev.com/ghpvc/?username=FindNoyan&color=00f0ff&style=for-the-badge&label=PROFILE+VIEWS"/>
+<a href="https://www.linkedin.com/in/noyantanveer/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://findnoyan.me"><img src="https://img.shields.io/badge/Portfolio-2B0057?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:noyantanveer35@gmail.com"><img src="https://img.shields.io/badge/Email-B967FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
-<br/>
+## About Me
 
-## 🧠 About Me
+- Senior Full-Stack Developer specialising in scalable web apps & AI-powered automation
+- Deep expertise in Web & AI development
+- Currently studying IT at Virtual University (VU)
+- Open to collaborating on interesting full-stack & automation projects
+- Reach me at **noyantanveer35@gmail.com**
 
-- 🎯 Senior Full-Stack Developer specializing in **scalable web apps** & **AI-powered automation**
-- 🖥️ My Upwork — [check my profile](https://www.upwork.com/freelancers/~0142802c1da34c8e5f)
-- 🛒 Deep expertise in **Web & AI** development
-- 📚 Currently studying IT at Virtual University (VU)
-- 🤝 Open to collaborating on interesting full-stack & automation projects
-- ✉️ Reach me at **noyantanveer35@gmail.com**
-
-<br/>
-
-## ⚙️ Tech Stack
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,php,html,css,react,nextjs,jquery,sass,tailwind,bootstrap,graphql,mysql,mongodb,firebase,laravel,figma,ps&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Shopify-0D1117?style=for-the-badge&logo=shopify&logoColor=95BF47"/>
-<img src="https://img.shields.io/badge/n8n-0D1117?style=for-the-badge&logo=n8n&logoColor=EA4B71"/>
-<img src="https://img.shields.io/badge/Zapier-0D1117?style=for-the-badge&logo=zapier&logoColor=FF4A00"/>
-</div>
-
-<br/>
-
-## 🚀 Featured Projects
-
-<!-- Swap these 3 rows with your real projects — name, 1-line description, live link -->
+## Tech Stack
 
 <div align="center">
 
-| Project | Description | Stack |
-|---|---|---|
-| **AutoFlow** | Dashboard for monitoring automated workflows — runs, failures, and time saved, at a glance | Next.js · Tailwind |
-| **Tasklane** | A Kanban-style task manager for small teams, with boards, due dates, and priority tracking. | Laravel · Blade |
-| **Cadence** | Marketing landing page for a scheduling-automation product — built for a fast first impression. | HTML · Tailwind · JS |
+**Languages**
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+
+**Frontend & Backend**
+
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+
+**AI & Automation**
+
+<img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini AI" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+<img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier" />
 
 </div>
 
-<br/>
+## Featured Projects
 
-## 📊 GitHub Stats
+| Project | Description | Stack | Live |
+| --- | --- | --- | --- |
+| [AutoFlow](https://github.com/FindNoyan/autoflow-dashboard) | Dashboard for monitoring automated workflows — runs, failures, and success rates at a glance | Next.js · Supabase | [Demo](https://autoflow.findnoyan.me) |
+| [LeadFlow](https://github.com/FindNoyan/leadflow-crm) | AI lead CRM with Hot/Warm/Cold scoring and an AI assistant over your own leads | Next.js · Supabase · Gemini | [Demo](https://leadflow.findnoyan.me) |
+| [TaskLane](https://github.com/FindNoyan/tasklane-app) | A Kanban-style task manager for small teams, with boards, due dates, and priority tracking | Laravel · Blade | Code on GitHub |
+| [Cadence](https://github.com/FindNoyan/cadence-landing) | Marketing landing page for a scheduling-automation product | HTML · Tailwind · JS | [Demo](https://cadence.findnoyan.me) |
+
+## GitHub Stats
 
 <div align="center">
-<img src="https://github-stats-extended.vercel.app/api?username=FindNoyan&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=BF91F3&text_color=C9D1D9" height="165"/>
-<img src="https://streak-stats.demolab.com/?user=FindNoyan&theme=radical&hide_border=true&background=0D1117&ring=00F0FF&fire=BF91F3&currStreakLabel=00F0FF" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=FindNoyan&show_icons=true&theme=synthwave&hide_border=true" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FindNoyan&layout=compact&theme=synthwave&hide_border=true&hide=Jupyter%20Notebook&langs_count=6" alt="Top languages" height="165" />
+
 </div>
+
+## Trophies
 
 <div align="center">
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=FindNoyan&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9" />
-</div>
 
-<br/>
-
-## 🏆 Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy-unserori.vercel.app/?username=FindNoyan&theme=light&no-frame=true&column=7&margin-w=8&margin-h=8"/>
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:302b63,100:0f0c29&height=120&section=footer" />
+<img src="https://github-profile-trophy.vercel.app/?username=FindNoyan&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" alt="GitHub trophies" />
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B967FF,50:2B0057,100:12002B&height=110&section=footer" alt="Footer banner" />
